@@ -12874,6 +12874,7 @@ create_odata_endpoint(
         "tot_dg_runexpenses": "decimal",
         "calc_val": "decimal",
         "exp_mort": "string",
+        "type": "int",
     },
 )
 
@@ -12926,6 +12927,7 @@ create_odata_endpoint(
         "tot_dg_runexpenses": "decimal",
         "calc_val": "decimal",
         "exp_mort": "string",
+        "type": "int",
     },
 )
 
@@ -12978,6 +12980,7 @@ create_odata_endpoint(
         "tot_dg_runexpenses": "decimal",
         "calc_val": "decimal",
         "exp_mort": "string",
+        "type": "int",
     },
 )
 create_odata_endpoint(
@@ -13029,6 +13032,7 @@ create_odata_endpoint(
         "tot_dg_runexpenses": "decimal",
         "calc_val": "decimal",
         "exp_mort": "string",
+        "type": "int",
     },
 )
 
