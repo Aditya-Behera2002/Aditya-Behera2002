@@ -12822,6 +12822,7 @@ create_odata_endpoint(
         "act_maintenance": "decimal",
         "gdiesel_amount": "decimal",
         "tot_dg_runexpenses": "decimal",
+        "trip_detail": "string",
     },
 )
 
@@ -12875,6 +12876,7 @@ create_odata_endpoint(
         "calc_val": "decimal",
         "exp_mort": "string",
         "type": "int",
+        "trip_detail": "string",
     },
 )
 
@@ -12928,6 +12930,7 @@ create_odata_endpoint(
         "calc_val": "decimal",
         "exp_mort": "string",
         "type": "int",
+        "trip_detail": "string",
     },
 )
 
@@ -12981,6 +12984,7 @@ create_odata_endpoint(
         "calc_val": "decimal",
         "exp_mort": "string",
         "type": "int",
+        "trip_detail": "string",
     },
 )
 create_odata_endpoint(
@@ -13033,6 +13037,7 @@ create_odata_endpoint(
         "calc_val": "decimal",
         "exp_mort": "string",
         "type": "int",
+        "trip_detail": "string",
     },
 )
 
